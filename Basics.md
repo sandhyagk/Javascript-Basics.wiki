@@ -53,7 +53,7 @@ There are two types
 1. object
 2. Array
 3. Function
-1. Object:
+### 1. Object:
 eg: let person = { // object literal
  name : "abc",
 age: 30
@@ -61,7 +61,15 @@ age: 30
 person.name = 'xyz'; // Dot notation
 person['name'] = 'abcd'; // bracket notation
 console.log(person.age);
-
-
+### 2. Arrays
+* Arrays is an object, it contains properties or bunch of key-value pairs that can access using the dot(.) notation
+* typeof person //output: object, typeof array is an object.
+* console.log(person.length); //returns number of items or elements in an array.
+### 3. Functions
+* Functions are one of the building blocks in JS, it is basically a set of statements that performs a task and calculates a value.
+eg: `function greet(name){
+    console.log("hello world " + name);
+}
+greet('john');`
 
 
