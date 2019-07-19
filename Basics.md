@@ -31,13 +31,19 @@ There are two types
 3. Boolean
 4. Undefined
 5. Null
-    Eg: let name="abc"; //String literal
-    let age = 30; // Number literal
+6. Eg: let name="abc"; //String literal
+     let age = 30; // Number literal
      let isApproved = true; //Boolean literal
      let firstName = undefined; // variable not initialized
      let lastName = null // explicitly to clear the values of variables so we assing to null
 
-
+## Dynamic Typing
+* Javascript is a dynamic language
+* There are two types of languages
+1. Static Languages
+2. Dynamic Languages
+* Static languages whenever a value of variable declared it cannot be changed.
+* In Dynamic, 
 
 
 
