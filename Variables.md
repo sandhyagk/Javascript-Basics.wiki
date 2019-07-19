@@ -9,3 +9,7 @@
 5. Use camel notation
 6. Are Case sensitive
 
+Eg: let firstName; // undefined
+ let firstName = "abc";
+
+
