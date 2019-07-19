@@ -66,7 +66,7 @@ console.log(person.age);
 * typeof person //output: object, typeof array is an object.
 * console.log(person.length); //returns number of items or elements in an array.
 ### 3. Functions
-* Functions are one of the building blocks in JS, it is basically a set of statements that performs a task and calculates a value.
+* Functions are one of the building blocks in JS, it is basically a set of statements that performs a task or calculates and returns a value.
 eg 1: `function greet(name){
     console.log("hello world " + name);
 }
