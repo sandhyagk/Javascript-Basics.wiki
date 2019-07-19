@@ -43,7 +43,12 @@ There are two types
 1. Static Languages
 2. Dynamic Languages
 * Static languages whenever a value of variable declared it cannot be changed.
-* In Dynamic, 
+* In Dynamic, value can be change at runtime.
+* typeof operator is used to check the type of a variable eg: typeof name //output: string
+* In JS, floating point and integers are numbers(typeof)
+* undefined is a type and also a value.
+* eg: typeof lastName //output : object
+
 
 
 
