@@ -31,8 +31,8 @@ There are two types
 3. Boolean
 4. Undefined
 5. Null
- Eg: let name="abc"; //String literal
-     let age = 30; // Number literal
+    Eg: let name="abc"; //String literal
+    let age = 30; // Number literal
      let isApproved = true; //Boolean literal
      let firstName = undefined; // variable not initialized
      let lastName = null // explicitly to clear the values of variables so we assing to null
