@@ -16,8 +16,9 @@ Eg: 1. let firstName; // undefined
 # Constants
 1. If we use const keyword while initializing variable, value of the variable will not change through out the program.
 Eg: const PI = 3.14;
+PI = 1.41;
 console.log(PI);
-//output: 3.14
+//output: uncaught TypeError: Assignment to constant variable at line 3
 2. use let keyword if we want to change the value of the variable.
 
 
