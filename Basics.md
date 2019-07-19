@@ -25,7 +25,7 @@ console.log(PI);
 There are two types 
 1. Primitive types are also called value types
 2. Reference types
-### Primitive types
+ ## Primitive types
 1. String
 2. Number
 3. Boolean
@@ -37,7 +37,7 @@ There are two types
      let firstName = undefined; // variable not initialized
      let lastName = null // explicitly to clear the values of variables so we assing to null
 
-## Dynamic Typing
+### Dynamic Typing
 * Javascript is a dynamic language
 * There are two types of languages
 1. Static Languages
@@ -48,6 +48,19 @@ There are two types
 * In JS, floating point and integers are numbers(typeof)
 * undefined is a type and also a value.
 * eg: typeof lastName //output : object
+
+## Reference Types
+1. object
+2. Array
+3. Function
+1. Object:
+eg: let person = { // object literal
+ name : "abc",
+age: 30
+}
+person.name = 'xyz'; // Dot notation
+person['name'] = 'abcd'; // bracket notation
+console.log(person.age);
 
 
 
