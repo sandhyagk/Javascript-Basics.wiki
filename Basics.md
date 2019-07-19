@@ -67,9 +67,13 @@ console.log(person.age);
 * console.log(person.length); //returns number of items or elements in an array.
 ### 3. Functions
 * Functions are one of the building blocks in JS, it is basically a set of statements that performs a task and calculates a value.
-eg: `function greet(name){
+eg 1: `function greet(name){
     console.log("hello world " + name);
 }
 greet('john');`
+2. `function square(number){
+    return number*number;
+}
+console.log(square(2));`
 
 
