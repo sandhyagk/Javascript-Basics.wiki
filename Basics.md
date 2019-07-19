@@ -21,5 +21,23 @@ console.log(PI);
 //output: uncaught TypeError: Assignment to constant variable at line 3
 2. use let keyword if we want to change the value of the variable.
 
+# Primitive Types
+There are two types 
+1. Primitive types are also called value types
+2. Reference types
+### Primitive types
+1. String
+2. Number
+3. Boolean
+4. Undefined
+5. Null
+ Eg: let name="abc"; //String literal
+     let age = 30; // Number literal
+     let isApproved = true; //Boolean literal
+     let firstName = undefined; // variable not initialized
+     let lastName = null // explicitly to clear the values of variables so we assing to null
+
+
+
 
 
