@@ -77,6 +77,28 @@ greet('john');`
 console.log(square(2));`
 
 # Control Flow
+### Loops:
+1. For
+2. while
+3. Do while
+4. For in
+5. For of
+* For, while and Do-while loops , with all these will repeat an action number of times.
+* But, for-in and for-of loops, to iterate over properties of an object or elements in an array
+eg:1.  `const person1 = {
+    name : 'john',
+    age : 20
+}
+for(let key in person1){
+    console.log(key, person1[key]);
+}`
+
+2. `const color = ['red','blue','black'];
+for(let index in color){
+    console.log(index,color[index]);
+}`
+
+
 
 
 
