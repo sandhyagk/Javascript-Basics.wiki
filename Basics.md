@@ -85,6 +85,7 @@ console.log(square(2));`
 5. For of
 * For, while and Do-while loops , with all these will repeat an action number of times.
 * But, for-in and for-of loops, to iterate over properties of an object or elements in an array
+### For-in loop
 eg:1.  `const person1 = {
     name : 'john',
     age : 20
@@ -97,6 +98,17 @@ for(let key in person1){
 for(let index in color){
     console.log(index,color[index]);
 }`
+
+### For-of loop
+* iterate over the elements or items in an array
+eg:`const color = ['red','blue','black'];
+for(let colors of color){
+    console.log(colors);
+}`
+* Break keyword, jump out of a loop
+* Continue keyword, jump to the next iteration
+
+# Objects
 
 
 
