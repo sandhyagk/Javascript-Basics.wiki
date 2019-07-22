@@ -109,6 +109,24 @@ for(let colors of color){
 * Continue keyword, jump to the next iteration
 
 # Objects
+* Purpose of object is to group related variables and also function that should operate on these variables.
+eg: `const circle = {
+     radius : 1,
+     location:{
+        x:1,
+        y:1
+     },
+     isVisible : true,
+     draw: function(){
+         console.log("dot notation");
+     }
+
+};
+
+circle.draw();
+// function draw();
+`
+
 
 
 
